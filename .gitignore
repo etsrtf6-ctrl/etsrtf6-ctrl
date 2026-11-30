@@ -1,0 +1,20 @@
+node_modules/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+
+# build output (rebuilt by `npm run build`)
+dist/
+
+# local runtime data / uploads / shared bridge
+.midad-uploads/
+.midad-shared/
+midad-opencode-bridge/
+
+# local platform config & tooling that may contain secrets
+.aistudio/
+opencode.json
+opencode.jsonc
+*.local
