@@ -1,3 +1,32 @@
+## 🚀 التشغيل السريع — حزمة جاهزة (بدون أي خطوة إضافية)
+
+> سبب عدم العمل سابقاً: لم يكن في المستودع `node_modules` ولا `dist` ولا ملف إعداد OpenCode. الحزمة الجاهزة أدناه تضمّها جميعاً.
+
+### أوبنتو / لينكس x64
+```bash
+mkdir -p ~/midad && cd ~/midad
+curl -LO https://github.com/etsrtf6-ctrl/etsrtf6-ctrl/releases/latest/download/midad-rahman-READY.tar.gz
+tar -xzf midad-rahman-READY.tar.gz
+npm start
+# افتح: http://localhost:3000
+```
+
+### تيرمكس أندرويد (ARM)
+```bash
+pkg install -y nodejs-lts git tar curl
+mkdir -p ~/midad && cd ~/midad
+curl -LO https://github.com/etsrtf6-ctrl/etsrtf6-ctrl/releases/latest/download/midad-rahman-SOURCE.tar.gz
+tar -xzf midad-rahman-SOURCE.tar.gz
+npm install
+PORT=3000 npm run dev
+```
+
+- 📦 صفحة الإصدار والحزم: https://github.com/etsrtf6-ctrl/etsrtf6-ctrl/releases/tag/v1.0.0
+- نماذج OpenCode المجانية (`big-pickle` و`nemotron-free`) تعمل بلا مفتاح عبر ملف الإعداد المضمّن.
+- لميزات Gemini: `cp .env.example .env` ثم ضع `GEMINI_API_KEY`.
+
+---
+
 # مداد الرحمن — Midad Al-Rahman
 
 <div dir="rtl">
